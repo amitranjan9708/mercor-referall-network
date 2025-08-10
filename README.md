@@ -1,5 +1,5 @@
 # Referral Network System - Mercor Challenge Solution
-
+###(Took 2 full days to code this solution)
 ## Database Design Overview
 
 ```mermaid
