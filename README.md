@@ -384,25 +384,3 @@ int min_bonus = sim.min_bonus_for_target(30, 200, adoption, 1e-3);
 
 ---
 
-## Key Business Insights from Testing
-
-From running the complete implementation, here are the key insights:
-
-### Network Growth Patterns
-- **Conservative campaigns** (p=0.05): ~264 hires in 60 days - steady, sustainable growth
-- **Aggressive campaigns** (p=0.3): ~657 hires in 30 days - rapid growth but quick capacity exhaustion
-
-### Bonus Optimization Results
-- **Small targets** (200 hires): $80 bonus achieves 221 hires in 30 days
-- **Large targets** (800 hires): $420 bonus required - diminishing returns evident
-- **Exponential scaling**: 1000 hire target requires $2,310 bonus - shows natural capacity limits
-
-### Practical Applications
-1. **HR Planning**: 66 days needed to reach 500 referrals with 10% daily probability
-2. **Budget Allocation**: Clear cost/benefit relationship for different hiring targets
-3. **Campaign Strategy**: Balance between aggressive short-term vs. sustainable long-term growth
-
-### Algorithm Performance
-- All metrics scale well with network size (tested up to 15-node hierarchies)
-- Binary search optimization reduces bonus calculation from O(n) to O(log n)
-- BFS-based calculations handle complex network topologies efficiently 
